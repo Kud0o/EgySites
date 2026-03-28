@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Discover Egypt — Explore the wonders of ancient Egyptian civilization. Visit the Pyramids, Sphinx, Luxor, Abu Simbel and more.">
+  <meta name="keywords"
+    content="Egypt, tourism, pyramids, sphinx, luxor, ancient egypt, pharaohs, travel, cairo, aswan, abu simbel">
+  <meta name="author" content="Discover Egypt">
+  <meta property="og:title" content="Discover Egypt — Land of the Pharaohs">
+  <meta property="og:description"
+    content="Journey through 5,000 years of civilization. Explore the most magnificent monuments of ancient Egypt.">
+  <meta property="og:type" content="website">
+  <title>Discover Egypt — Land of the Pharaohs</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>">
+</head>
+
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div class="loader-screen">
+    <div class="loader-scarab"></div>
+    <p class="loader-text">AWAKENING THE ANCIENTS</p>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="nav-logo" onclick="navigateHome(event)">
+      <span class="nav-logo-icon">𓂀</span>
+      <span class="nav-logo-text" id="navTitle">DISCOVER EGYPT</span>
+    </a>
+    <div class="nav-actions">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="en" onclick="toggleLanguage('en')">EN</button>
+        <button class="lang-btn" data-lang="ar" onclick="toggleLanguage('ar')">عربي</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HOME PAGE -->
+  <main class="home-page" id="homePage">
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <span class="hero-hieroglyphs left">𓀀 𓁐 𓂋 𓃭 𓅃 𓆣 𓇌 𓈖 𓊽 𓋴 𓌙 𓍯 𓎡 𓏏</span>
+      <span class="hero-hieroglyphs right">𓏏 𓎡 𓍯 𓌙 𓋴 𓊽 𓈖 𓇌 𓆣 𓅃 𓃭 𓂋 𓁐 𓀀</span>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow" id="heroEyebrow">✦ Land of the Pharaohs ✦</p>
+        <h1 class="hero-title" id="heroTitle">Discover the Wonders of Egypt</h1>
+        <p class="hero-subtitle" id="heroSubtitle">Journey through 5,000 years of civilization. From the majestic
+          pyramids to the serene temples along the Nile, experience the timeless magic of ancient Egypt.</p>
+        <button class="hero-cta" id="heroCta" onclick="scrollToCards()">
+          Explore Destinations <span style="font-size:1.1em">☥</span>
+        </button>
+      </div>
+
+      <div class="hero-scroll-indicator">
+        <div class="scroll-line"></div>
+      </div>
+
+      <div class="hero-egyptian-border"></div>
+    </section>
+
+    <!-- SECTION DIVIDER -->
+    <div class="section-divider"><span class="divider-icon">𓁹</span></div>
+
+    <!-- DESTINATIONS SECTION -->
+    <section class="cards-section" id="cardsSection">
+      <div class="section-header">
+        <h2 id="sectionTitle">Sacred Destinations</h2>
+        <p id="sectionSubtitle">Explore the most magnificent monuments of ancient Egyptian civilization</p>
+      </div>
+      <div class="cards-grid" id="cardsGrid">
+        <!-- Cards rendered by JS -->
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-hieroglyphs">𓀀 𓁐 𓂋 𓃭 𓅃 𓆣 𓇌 𓈖</div>
+      <p class="footer-text" id="footerText">© 2026 Discover Egypt. Crafted with <span>♥</span> for the Land of the
+        Pharaohs.</p>
+    </footer>
+
+  </main>
+
+  <!-- DETAIL PAGE -->
+  <div class="detail-page" id="detailPage">
+    <!-- Rendered by JS -->
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+
+</html>
