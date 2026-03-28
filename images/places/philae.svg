@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" style="stop-color:#5BA3D9"/>
+      <stop offset="70%" style="stop-color:#89C4E8"/>
+      <stop offset="100%" style="stop-color:#C4E0F0"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" style="stop-color:#2980B9"/>
+      <stop offset="50%" style="stop-color:#3498DB"/>
+      <stop offset="100%" style="stop-color:#5DADE2"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" style="stop-color:#D4B896"/>
+      <stop offset="100%" style="stop-color:#C4A876"/>
+    </linearGradient>
+  </defs>
+  <!-- Sky -->
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <!-- Water -->
+  <rect x="0" y="320" width="800" height="180" fill="url(#water)"/>
+  <!-- Water ripples -->
+  <path d="M0 340 Q50 335 100 340 Q150 345 200 340 Q250 335 300 340 Q350 345 400 340 Q450 335 500 340 Q550 345 600 340 Q650 335 700 340 Q750 345 800 340" fill="none" stroke="#6BB3D9" stroke-width="1.5" opacity="0.5"/>
+  <path d="M0 370 Q50 365 100 370 Q150 375 200 370 Q250 365 300 370 Q350 375 400 370 Q450 365 500 370 Q550 375 600 370 Q650 365 700 370 Q750 375 800 370" fill="none" stroke="#6BB3D9" stroke-width="1" opacity="0.4"/>
+  <!-- Island base -->
+  <ellipse cx="400" cy="325" rx="250" ry="35" fill="#C4A876"/>
+  <!-- Temple platform -->
+  <rect x="200" y="180" width="400" height="145" fill="url(#stone)"/>
+  <!-- Main pylon (gateway) -->
+  <rect x="220" y="140" width="80" height="185" fill="#C4A876"/>
+  <rect x="500" y="140" width="80" height="185" fill="#C4A876"/>
+  <!-- Pylon slant (tapered walls) -->
+  <polygon points="220,140 230,120 290,120 300,140" fill="#B8A06A"/>
+  <polygon points="500,140 510,120 570,120 580,140" fill="#B8A06A"/>
+  <!-- Entrance -->
+  <rect x="300" y="200" width="200" height="125" fill="#D4B896"/>
+  <rect x="370" y="240" width="60" height="85" fill="#5C4033"/>
+  <path d="M370 240 Q400 220 430 240" fill="#C4A876"/>
+  <!-- Columns -->
+  <rect x="310" y="200" width="12" height="125" fill="#C49560" rx="2"/>
+  <rect x="335" y="200" width="12" height="125" fill="#C49560" rx="2"/>
+  <rect x="455" y="200" width="12" height="125" fill="#C49560" rx="2"/>
+  <rect x="480" y="200" width="12" height="125" fill="#C49560" rx="2"/>
+  <!-- Column capitals (lotus style) -->
+  <ellipse cx="316" cy="198" rx="10" ry="5" fill="#D4AF37"/>
+  <ellipse cx="341" cy="198" rx="10" ry="5" fill="#D4AF37"/>
+  <ellipse cx="461" cy="198" rx="10" ry="5" fill="#D4AF37"/>
+  <ellipse cx="486" cy="198" rx="10" ry="5" fill="#D4AF37"/>
+  <!-- Kiosk of Trajan (right side) -->
+  <rect x="610" y="220" width="100" height="105" fill="url(#stone)" opacity="0.9"/>
+  <rect x="615" y="220" width="8" height="105" fill="#C49560" rx="1"/>
+  <rect x="637" y="220" width="8" height="105" fill="#C49560" rx="1"/>
+  <rect x="659" y="220" width="8" height="105" fill="#C49560" rx="1"/>
+  <rect x="681" y="220" width="8" height="105" fill="#C49560" rx="1"/>
+  <rect x="702" y="220" width="8" height="105" fill="#C49560" rx="1"/>
+  <!-- Kiosk roof -->
+  <rect x="605" y="212" width="110" height="12" fill="#B8A06A" rx="2"/>
+  <!-- Decorative band -->
+  <rect x="200" y="178" width="400" height="6" fill="#D4AF37" opacity="0.7"/>
+  <!-- Hieroglyphic details on pylons -->
+  <rect x="235" y="160" width="50" height="4" fill="#B8895A" rx="1"/>
+  <rect x="235" y="170" width="50" height="4" fill="#B8895A" rx="1"/>
+  <rect x="515" y="160" width="50" height="4" fill="#B8895A" rx="1"/>
+  <rect x="515" y="170" width="50" height="4" fill="#B8895A" rx="1"/>
+  <!-- Vegetation -->
+  <ellipse cx="170" cy="300" rx="20" ry="25" fill="#2D5016" opacity="0.7"/>
+  <ellipse cx="635" cy="300" rx="18" ry="22" fill="#2D5016" opacity="0.7"/>
+  <!-- Small boat -->
+  <path d="M100 380 Q120 395 180 380" fill="#8B6914" stroke="#6B4914" stroke-width="1"/>
+  <!-- Reflection -->
+  <rect x="200" y="330" width="400" height="60" fill="#C4A876" opacity="0.15"/>
+  <!-- Title -->
+  <text x="400" y="470" text-anchor="middle" font-family="serif" font-size="26" fill="white" font-weight="bold">Philae Temple — Agilkia Island, Aswan</text>
+</svg>
