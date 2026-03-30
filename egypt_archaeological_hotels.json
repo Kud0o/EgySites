@@ -1,0 +1,396 @@
+{
+  "metadata": {
+    "project": "Egypt Archaeological Sites — Nearby Hotels",
+    "description": "Bilingual hotel data (Arabic & English) for 8 major Egyptian archaeological sites",
+    "total_sites": 8,
+    "hotels_per_site": 3,
+    "last_updated": "2026-03-31",
+    "fields": ["site_id","site_name_ar","site_name_en","site_location_ar","site_location_en","hotel_id","hotel_name","stars","rating","rating_count","address_ar","address_en","phone","features_ar","features_en"]
+  },
+  "sites": [
+    {
+      "site_id": 1,
+      "site_name_ar": "معبد أبو سمبل",
+      "site_name_en": "Abu Simbel Temple",
+      "site_location_ar": "أبو سمبل، محافظة أسوان",
+      "site_location_en": "Abu Simbel, Aswan Governorate",
+      "hotels": [
+        {
+          "hotel_id": "ABU_01",
+          "hotel_name_ar": "سيتي أبو سمبل ليك ريزورت",
+          "hotel_name_en": "Seti Abu Simbel Lake Resort",
+          "stars": 4,
+          "rating": 4.3,
+          "rating_count": 1091,
+          "address_ar": "أبو سمبل، محافظة أسوان 1211122",
+          "address_en": "Abu Simbel, Aswan Governorate 1211122",
+          "phone": "+20 97 3400727",
+          "features_ar": ["إطلالة مباشرة على بحيرة ناصر", "حمام سباحة", "بوفيه متنوع", "قريب جداً من المعبد", "أجواء نوبية ملونة"],
+          "features_en": ["Direct view of Lake Nasser", "Swimming pool", "Varied buffet", "Very close to the temple", "Colorful Nubian atmosphere"]
+        },
+        {
+          "hotel_id": "ABU_02",
+          "hotel_name_ar": "أزال لاغونز ريزورت",
+          "hotel_name_en": "Azal Lagoons Resort Abu Simbel",
+          "stars": 5,
+          "rating": 4.5,
+          "rating_count": 165,
+          "address_ar": "أبو سمبل، قسم الواحات الخارجة، أسوان 82515",
+          "address_en": "Abu Simbel, Qesm El Wahat El Kharga, Aswan 82515",
+          "phone": "+20 11 11343242",
+          "features_ar": ["فيلات بحمامات سباحة خاصة", "إطلالة بانورامية على البحيرة", "رحلات قارب عند الفجر", "غرف واسعة ومجهزة", "مطبخ صغير في الوحدات"],
+          "features_en": ["Villas with private pools", "Panoramic lake views", "Sunrise boat trips", "Spacious well-equipped rooms", "Kitchenette in units"]
+        },
+        {
+          "hotel_id": "ABU_03",
+          "hotel_name_ar": "كابارا النوبية",
+          "hotel_name_en": "Kabara Nubian House & Restaurant",
+          "stars": 3,
+          "rating": 4.7,
+          "rating_count": 458,
+          "address_ar": "حي منشية النوبة، أبو سمبل، أسوان",
+          "address_en": "Manshiet El Nuba District, Abu Simbel, Aswan",
+          "phone": "+20 11 10656497",
+          "features_ar": ["طابع نوبي أصيل", "غرف هادئة وواسعة", "مطعم بأكلات نوبية تقليدية", "ترحيب دافئ من السكان المحليين", "بالقرب من مركز القرية"],
+          "features_en": ["Authentic Nubian style", "Quiet spacious rooms", "Traditional Nubian cuisine restaurant", "Warm local hospitality", "Near village center"]
+        }
+      ]
+    },
+    {
+      "site_id": 2,
+      "site_name_ar": "الأهرامات",
+      "site_name_en": "Pyramids of Giza",
+      "site_location_ar": "الهرم، الجيزة",
+      "site_location_en": "Al Haram, Giza",
+      "hotels": [
+        {
+          "hotel_id": "PYR_01",
+          "hotel_name_ar": "ماريوت مينا هاوس",
+          "hotel_name_en": "Marriott Mena House, Cairo",
+          "stars": 5,
+          "rating": 4.6,
+          "rating_count": 14128,
+          "address_ar": "6 طريق الأهرامات، الهرم، الجيزة 12556",
+          "address_en": "6 Pyramids Road, Al Haram, Giza 12556",
+          "phone": "+20 2 33773222",
+          "features_ar": ["إطلالة مباشرة على الأهرامات", "حمام سباحة", "مطاعم فاخرة متعددة", "موقع أيقوني تاريخي منذ القرن 19", "حدائق ملكية"],
+          "features_en": ["Direct pyramid view", "Swimming pool", "Multiple fine dining restaurants", "Iconic 19th-century heritage property", "Royal gardens"]
+        },
+        {
+          "hotel_id": "PYR_02",
+          "hotel_name_ar": "بيست فيو بيراميدز هوتيل",
+          "hotel_name_en": "Best View Pyramids Hotel",
+          "stars": 3,
+          "rating": 4.3,
+          "rating_count": 2332,
+          "address_ar": "13 شارع جمال عبد الناصر، نزلة السمان، الهرم، الجيزة",
+          "address_en": "13 Gamal Abdel Nasser St, Nazlet El Semman, Giza",
+          "phone": "+20 2 37719971",
+          "features_ar": ["مطعم سطح بإطلالة مذهلة على الأهرامات", "غرف بجاكوزي", "5 دقائق مشياً من موقع الأهرامات", "إشراق وغروب الشمس على الأهرامات", "طاقم متميز"],
+          "features_en": ["Rooftop restaurant with stunning pyramid views", "Jacuzzi rooms", "5-minute walk to the Pyramids", "Pyramid sunrise & sunset views", "Outstanding staff"]
+        },
+        {
+          "hotel_id": "PYR_03",
+          "hotel_name_ar": "يامور بيراميدز فيو",
+          "hotel_name_en": "Yamour Pyramids View",
+          "stars": 3,
+          "rating": 4.8,
+          "rating_count": 31,
+          "address_ar": "18 شارع أبو الهول السياحي، نزلة السمان، الهرم، الجيزة",
+          "address_en": "18 Abu El Hol El Siyahi St, Nazlet El Semman, Giza",
+          "phone": "+20 10 05010954",
+          "features_ar": ["أوضح إطلالة على الأهرامات بدون عوائق", "إفطار على السطح أمام الأهرامات مباشرة", "طاقم استقبال متميز جداً", "هادئ ومريح", "قريب من الأسواق والمطاعم"],
+          "features_en": ["Clearest unobstructed pyramid view", "Rooftop breakfast directly facing pyramids", "Exceptional reception staff", "Peaceful & comfortable", "Close to markets & restaurants"]
+        }
+      ]
+    },
+    {
+      "site_id": 3,
+      "site_name_ar": "أبو الهول",
+      "site_name_en": "The Great Sphinx",
+      "site_location_ar": "نزلة السمان، الهرم، الجيزة",
+      "site_location_en": "Nazlet El Semman, Al Haram, Giza",
+      "hotels": [
+        {
+          "hotel_id": "SPH_01",
+          "hotel_name_ar": "ماريوت مينا هاوس",
+          "hotel_name_en": "Marriott Mena House, Cairo",
+          "stars": 5,
+          "rating": 4.6,
+          "rating_count": 14128,
+          "address_ar": "6 طريق الأهرامات، الهرم، الجيزة 12556",
+          "address_en": "6 Pyramids Road, Al Haram, Giza 12556",
+          "phone": "+20 2 33773222",
+          "features_ar": ["أقرب الفنادق الفاخرة لأبو الهول والأهرامات", "حمام سباحة", "مطاعم راقية", "إرث تاريخي فاخر", "قريب من عرض الصوت والضوء"],
+          "features_en": ["Closest luxury hotel to the Sphinx & Pyramids", "Swimming pool", "Fine dining restaurants", "Prestigious historic heritage", "Near Sound & Light show"]
+        },
+        {
+          "hotel_id": "SPH_02",
+          "hotel_name_ar": "بيراميدز فالي بوتيك هوتيل",
+          "hotel_name_en": "Pyramids Valley Boutique Hotel",
+          "stars": 3,
+          "rating": 4.1,
+          "rating_count": 296,
+          "address_ar": "25 شارع أبو الهول السياحي، نزلة السمان، الهرم، الجيزة",
+          "address_en": "25 Abu El Hool El Siyahi St, Nazlet El Semman, Giza",
+          "phone": "+20 2 37730057",
+          "features_ar": ["مطعم سطح بإطلالة على الأهرامات وأبو الهول", "طعام مصري وعالمي متنوع", "موقع آمن وهادئ", "غرف نظيفة ومريحة", "خدمة تاكسي موثوقة"],
+          "features_en": ["Rooftop restaurant overlooking Sphinx & Pyramids", "Varied Egyptian & international menu", "Safe & quiet location", "Clean comfortable rooms", "Reliable taxi service"]
+        },
+        {
+          "hotel_id": "SPH_03",
+          "hotel_name_ar": "فور سيزونز القاهرة — فيرست ريزيدنس",
+          "hotel_name_en": "Four Seasons Hotel Cairo at The First Residence",
+          "stars": 5,
+          "rating": 4.7,
+          "rating_count": 10130,
+          "address_ar": "35 شارع الجيزة، الجيزة 12311",
+          "address_en": "35 Giza St, Al Giza 12311",
+          "phone": "+20 2 35671600",
+          "features_ar": ["5 نجوم فاخرة عالمية", "إطلالة نيلية", "سبا متكامل", "قريب من الأهرامات والمتحف الكبير", "خدمة استثنائية على مستوى عالمي"],
+          "features_en": ["World-class 5-star luxury", "Nile view", "Full spa", "Close to Pyramids & Grand Egyptian Museum", "World-class service"]
+        }
+      ]
+    },
+    {
+      "site_id": 4,
+      "site_name_ar": "معبد الأقصر",
+      "site_name_en": "Luxor Temple",
+      "site_location_ar": "الأقصر، محافظة الأقصر",
+      "site_location_en": "Luxor City, Luxor Governorate",
+      "hotels": [
+        {
+          "hotel_id": "LUX_01",
+          "hotel_name_ar": "سوفيتيل وينتر بالاس الأقصر",
+          "hotel_name_en": "Sofitel Winter Palace Luxor",
+          "stars": 5,
+          "rating": 4.8,
+          "rating_count": 6202,
+          "address_ar": "17 كورنيش النيل، الأقصر 11432",
+          "address_en": "17 Corniche El Nile, Luxor City 11432",
+          "phone": "+20 95 2380422",
+          "features_ar": ["قصر تاريخي منذ 1886م", "حدائق ملكية فاخرة", "أقرب الفنادق الفاخرة لمعبد الأقصر مشياً", "إطلالة نيلية", "خدمة راقية عالمية المستوى"],
+          "features_en": ["Historic palace since 1886", "Luxurious royal gardens", "Closest luxury hotel to Luxor Temple (walkable)", "Nile view", "World-class refined service"]
+        },
+        {
+          "hotel_id": "LUX_02",
+          "hotel_name_ar": "ستايغنبرغر نايل بالاس الأقصر",
+          "hotel_name_en": "Steigenberger Nile Palace Luxor",
+          "stars": 5,
+          "rating": 4.6,
+          "rating_count": 4125,
+          "address_ar": "شارع خالد بن الوليد، الأقصر 85111",
+          "address_en": "Khaled Ben El-Waleed Street, Luxor 85111",
+          "phone": "+20 95 2366999",
+          "features_ar": ["5 مطاعم متنوعة", "حمام سباحة بإطلالة نيلية", "موقع مركزي على الكورنيش", "مفتوح 24 ساعة", "قريب مشياً من معبد الأقصر"],
+          "features_en": ["5 varied restaurants", "Nile-view pool", "Central Corniche location", "Open 24 hours", "Short walk to Luxor Temple"]
+        },
+        {
+          "hotel_id": "LUX_03",
+          "hotel_name_ar": "نفرتيتي هوتيل الأقصر",
+          "hotel_name_en": "Nefertiti Hotel Luxor",
+          "stars": 3,
+          "rating": 4.3,
+          "rating_count": 1377,
+          "address_ar": "شارع المعبد، الأقصر 85951",
+          "address_en": "Temple Street, Luxor City 85951",
+          "phone": "+20 10 00329991",
+          "features_ar": ["يقع حرفياً بجوار معبد الأقصر", "مطعم سطح بإطلالة على النيل والمعبد", "أسعار مناسبة ومنافسة", "خدمات رحلات البالون", "طاقم دافئ وودود"],
+          "features_en": ["Located literally beside Luxor Temple", "Rooftop restaurant with Nile & temple views", "Affordable competitive prices", "Hot air balloon tour services", "Warm & friendly staff"]
+        }
+      ]
+    },
+    {
+      "site_id": 5,
+      "site_name_ar": "وادي الملوك",
+      "site_name_en": "Valley of the Kings",
+      "site_location_ar": "الضفة الغربية، الأقصر",
+      "site_location_en": "West Bank, Luxor",
+      "hotels": [
+        {
+          "hotel_id": "VOK_01",
+          "hotel_name_ar": "المديرة هوتيل",
+          "hotel_name_en": "Al Moudira Hotel",
+          "stars": 5,
+          "rating": 4.6,
+          "rating_count": 392,
+          "address_ar": "القرنة، الضفة الغربية، الأقصر",
+          "address_en": "Al Qarna, West Bank, Luxor",
+          "phone": "+20 12 23251307",
+          "features_ar": ["الضفة الغربية — أقرب للمواقع الأثرية", "مزرعة عضوية farm-to-table", "حدائق فاخرة فسيحة", "سبا متكامل", "مسبح مكيف ودافئ", "طراز معماري فريد"],
+          "features_en": ["West Bank — closest to archaeological sites", "Organic farm-to-table dining", "Lush luxury gardens", "Full spa", "Heated pool", "Unique architecture"]
+        },
+        {
+          "hotel_id": "VOK_02",
+          "hotel_name_ar": "هيلتون الأقصر ريزورت وسبا",
+          "hotel_name_en": "Hilton Luxor Resort & Spa",
+          "stars": 5,
+          "rating": 4.6,
+          "rating_count": 3278,
+          "address_ar": "منطقة الكرنك، الأقصر 85954",
+          "address_en": "Karnak Area, Luxor 85954",
+          "phone": "+20 95 2399999",
+          "features_ar": ["إطلالة مباشرة على وادي الملوك من الشرفة", "مشاهدة البالون يطير كل صباح", "حمامات سباحة متعددة", "سبا متكامل", "على ضفاف النيل"],
+          "features_en": ["Direct Valley of the Kings view from balcony", "Daily hot air balloons at sunrise", "Multiple swimming pools", "Full spa", "Nile-front location"]
+        },
+        {
+          "hotel_id": "VOK_03",
+          "hotel_name_ar": "جولي فيل ريزورت وسبا — كينغز آيلاند",
+          "hotel_name_en": "Jolie Ville Resort & Spa Kings Island Luxor",
+          "stars": 5,
+          "rating": 4.5,
+          "rating_count": 3290,
+          "address_ar": "جزيرة الكرنك، الأقصر",
+          "address_en": "Kings Island, Luxor",
+          "phone": "+20 95 2274855",
+          "features_ar": ["منتجع على جزيرة وسط النيل", "حدائق واسعة وهادئة", "سبا كامل", "بوفيه ممتاز", "شاتل يومي للمدينة والمواقع الأثرية"],
+          "features_en": ["Resort on a Nile island", "Expansive peaceful gardens", "Full spa", "Excellent buffet", "Daily shuttle to city & archaeological sites"]
+        }
+      ]
+    },
+    {
+      "site_id": 6,
+      "site_name_ar": "المتحف المصري",
+      "site_name_en": "Egyptian Museum",
+      "site_location_ar": "ميدان التحرير، القاهرة",
+      "site_location_en": "Tahrir Square, Cairo",
+      "hotels": [
+        {
+          "hotel_id": "MUS_01",
+          "hotel_name_ar": "ستايغنبرغر التحرير",
+          "hotel_name_en": "Steigenberger Hotel El Tahrir Cairo",
+          "stars": 5,
+          "rating": 4.8,
+          "rating_count": 22868,
+          "address_ar": "2 شارع قصر النيل، قصر النيل، القاهرة",
+          "address_en": "2 Kasr Al Nile, Qasr El Nil, Cairo",
+          "phone": "+20 2 25750777",
+          "features_ar": ["الأعلى تقييماً في القاهرة", "5 دقائق من المتحف المصري", "بوفيه إفطار استثنائي", "سبا ومركز لياقة", "حمام سباحة", "موقع مركزي بالقرب من التحرير"],
+          "features_en": ["Highest rated hotel in Cairo", "5 minutes from Egyptian Museum", "Exceptional breakfast buffet", "Spa & fitness center", "Swimming pool", "Central location near Tahrir"]
+        },
+        {
+          "hotel_id": "MUS_02",
+          "hotel_name_ar": "نايل ريتز-كارلتون القاهرة",
+          "hotel_name_en": "The Nile Ritz-Carlton, Cairo",
+          "stars": 5,
+          "rating": 4.6,
+          "rating_count": 19049,
+          "address_ar": "1113 كورنيش النيل، القاهرة 11221",
+          "address_en": "1113 Nile Corniche, Cairo 11221",
+          "phone": "+20 2 25778899",
+          "features_ar": ["مجاور للمتحف المصري مباشرة", "إطلالة بانورامية على النيل وميدان التحرير", "تاريخ راسخ منذ الخمسينيات", "حمام سباحة خارجي", "مطاعم راقية متعددة"],
+          "features_en": ["Directly adjacent to Egyptian Museum", "Panoramic Nile & Tahrir Square views", "Storied history since the 1950s", "Outdoor pool", "Multiple upscale restaurants"]
+        },
+        {
+          "hotel_id": "MUS_03",
+          "hotel_name_ar": "رمسيس هيلتون",
+          "hotel_name_en": "Ramses Hilton",
+          "stars": 5,
+          "rating": 4.2,
+          "rating_count": 29748,
+          "address_ar": "1115 كورنيش النيل، بولاق، القاهرة 12344",
+          "address_en": "1115 Nile Corniche, Bulaq, Cairo 12344",
+          "phone": "+20 2 25777444",
+          "features_ar": ["يواجه النيل والمتحف المصري مباشرة", "بنك وصراف آلي 24 ساعة", "أمان عالٍ ومراقبة متكاملة", "مطاعم متعددة", "الأكثر تقييماً من الزوار في مصر"],
+          "features_en": ["Directly faces the Nile & Egyptian Museum", "24hr bank & ATM in lobby", "High security & full surveillance", "Multiple restaurants", "Most-reviewed hotel in Egypt"]
+        }
+      ]
+    },
+    {
+      "site_id": 7,
+      "site_name_ar": "وادي فيلة",
+      "site_name_en": "Philae Temple",
+      "site_location_ar": "جزيرة فيلة، أسوان",
+      "site_location_en": "Philae Island, Aswan",
+      "hotels": [
+        {
+          "hotel_id": "PHI_01",
+          "hotel_name_ar": "سوفيتيل ليجند أولد كاتاراكت أسوان",
+          "hotel_name_en": "Sofitel Legend Old Cataract Aswan",
+          "stars": 5,
+          "rating": 4.9,
+          "rating_count": 9898,
+          "address_ar": "شارع أبطال التحرير، أسوان 81511",
+          "address_en": "Abtal El Tahrir Street, Aswan 81511",
+          "phone": "+20 10 22229071",
+          "features_ar": ["الأعلى تقييماً في أسوان", "أقام فيه أجاثا كريستي وتشرشل", "إطلالة خيالية على النيل وجزيرة الفيل", "قريب من معبد فيلة", "فندق أسطوري بتاريخ عريق"],
+          "features_en": ["Highest rated in Aswan", "Agatha Christie & Churchill stayed here", "Dreamlike Nile & Elephantine Island view", "Close to Philae Temple", "Legendary hotel with rich history"]
+        },
+        {
+          "hotel_id": "PHI_02",
+          "hotel_name_ar": "موفنبيك أسوان",
+          "hotel_name_en": "Mövenpick Aswan",
+          "stars": 5,
+          "rating": 4.7,
+          "rating_count": 10937,
+          "address_ar": "جزيرة إيليفانتين، أسوان 1240881",
+          "address_en": "Elephantine Island, Aswan 1240881",
+          "phone": "+20 97 2454455",
+          "features_ar": ["على جزيرة إيليفانتين وسط النيل", "عبّارة مجانية للضفة", "قريب جداً من معبد فيلة", "إفطار ممتاز", "خدمة متميزة وترحيب استثنائي"],
+          "features_en": ["On Elephantine Island in the Nile", "Free ferry to shore", "Very close to Philae Temple", "Excellent breakfast", "Outstanding service & exceptional welcome"]
+        },
+        {
+          "hotel_id": "PHI_03",
+          "hotel_name_ar": "بن بن باي ذارا هوتلز",
+          "hotel_name_en": "BenBen By Dhara Hotels",
+          "stars": 4,
+          "rating": 4.4,
+          "rating_count": 356,
+          "address_ar": "أسوان، محافظة أسوان 1240263",
+          "address_en": "Aswan, Aswan Governorate 1240263",
+          "phone": "+20 10 98134393",
+          "features_ar": ["تصميم نوبي مستوحى من المتوسط", "شرفات بجاكوزي وإطلالة نيلية", "قارب شاتل يمر بجانب معبد فيلة", "سبا متكامل", "طعام استثنائي وطاقم ودود"],
+          "features_en": ["Nubian-Mediterranean inspired design", "Balcony jacuzzi with Nile views", "Shuttle boat passing Philae Temple", "Full spa", "Exceptional food & friendly team"]
+        }
+      ]
+    },
+    {
+      "site_id": 8,
+      "site_name_ar": "معبد الكرنك",
+      "site_name_en": "Karnak Temple",
+      "site_location_ar": "الكرنك، الأقصر",
+      "site_location_en": "Karnak, Luxor",
+      "hotels": [
+        {
+          "hotel_id": "KAR_01",
+          "hotel_name_ar": "هيلتون الأقصر ريزورت وسبا",
+          "hotel_name_en": "Hilton Luxor Resort & Spa",
+          "stars": 5,
+          "rating": 4.6,
+          "rating_count": 3278,
+          "address_ar": "منطقة الكرنك، الأقصر 85954",
+          "address_en": "Karnak Area, Luxor 85954",
+          "phone": "+20 95 2399999",
+          "features_ar": ["يقع في منطقة الكرنك مباشرة", "أقرب فندق 5 نجوم لمعبد الكرنك", "حمامات سباحة متعددة", "سبا متكامل", "إطلالة نيلية مذهلة", "مشاهدة البالون يومياً عند الفجر"],
+          "features_en": ["Located directly in the Karnak area", "Closest 5-star hotel to Karnak Temple", "Multiple swimming pools", "Full spa", "Stunning Nile view", "Daily balloon sightings at dawn"]
+        },
+        {
+          "hotel_id": "KAR_02",
+          "hotel_name_ar": "جول الأقصر هوتيل — إطلالة على النيل",
+          "hotel_name_en": "Jewel Luxor Hotel Nile View",
+          "stars": 3,
+          "rating": 4.1,
+          "rating_count": 731,
+          "address_ar": "كورنيش النيل، الكرنك، الأقصر",
+          "address_en": "Corniche El Nile, Karnak, Luxor",
+          "phone": "+20 95 2372320",
+          "features_ar": ["500 متر فقط من معبد الكرنك", "إطلالة نيلية", "غرف واسعة", "طاقم متعاون ومتفاعل", "قريب من معبد الأقصر أيضاً", "أسعار مناسبة"],
+          "features_en": ["Only 500m from Karnak Temple", "Nile view", "Spacious rooms", "Helpful & interactive staff", "Also close to Luxor Temple", "Affordable prices"]
+        },
+        {
+          "hotel_id": "KAR_03",
+          "hotel_name_ar": "إيبيروتيل الأقصر باي جاز",
+          "hotel_name_en": "Iberotel Luxor By JAZ",
+          "stars": 4,
+          "rating": 4.3,
+          "rating_count": 3242,
+          "address_ar": "شارع خالد بن الوليد، الأقصر",
+          "address_en": "Khaled Ibn Al Walid Street, Luxor",
+          "phone": "+20 95 2380925",
+          "features_ar": ["موقع مركزي ممتاز على الكورنيش", "حديقة وحمام سباحة", "إطلالة على النيل والضفة الغربية", "مسافة مشي لمعبد الأقصر والكرنك", "مفتوح 24 ساعة"],
+          "features_en": ["Excellent central Corniche location", "Garden & swimming pool", "Nile & West Bank view", "Walkable to Luxor & Karnak Temples", "Open 24 hours"]
+        }
+      ]
+    }
+  ]
+}
